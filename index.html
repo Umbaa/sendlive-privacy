@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>샌드라이브 개인정보처리방침 | SendLive Privacy Policy</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --fg: #1f2328;
+    --muted: #57606a;
+    --border: #d0d7de;
+    --accent: #0969da;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", "Noto Sans KR", sans-serif;
+    color: var(--fg);
+    background: var(--bg);
+    line-height: 1.7;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 40px 20px 80px;
+  }
+  header {
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 16px;
+    margin-bottom: 32px;
+  }
+  h1 {
+    font-size: 1.8rem;
+    margin: 0 0 4px;
+  }
+  .sub {
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  h2 {
+    font-size: 1.25rem;
+    margin: 36px 0 12px;
+    border-bottom: 1px solid var(--border);
+    padding-bottom: 6px;
+  }
+  h3 {
+    font-size: 1.05rem;
+    margin: 20px 0 8px;
+  }
+  p, li { font-size: 0.97rem; }
+  ul { padding-left: 22px; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 0.93rem;
+  }
+  th, td {
+    border: 1px solid var(--border);
+    padding: 8px 10px;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #f6f8fa; }
+  code {
+    background: #f6f8fa;
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  .lang-toggle {
+    text-align: right;
+    margin-bottom: 16px;
+  }
+  .lang-toggle a {
+    color: var(--accent);
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  .effective {
+    background: #f6f8fa;
+    border-left: 3px solid var(--accent);
+    padding: 10px 14px;
+    margin: 16px 0 0;
+    font-size: 0.92rem;
+    color: var(--muted);
+  }
+  footer {
+    margin-top: 60px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 0.88rem;
+  }
+  hr.section-divider {
+    border: 0;
+    border-top: 2px dashed var(--border);
+    margin: 60px 0;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<div class="lang-toggle">
+  <a href="#en">English ↓</a>
+</div>
+
+<!-- =========================== KOREAN =========================== -->
+<header id="ko">
+  <h1>샌드라이브(SendLive) 개인정보처리방침</h1>
+  <p class="sub">최종 수정일: 2026년 4월 28일 · 시행일: 2026년 4월 28일</p>
+</header>
+
+<p>
+  샌드라이브(이하 "서비스")는 이용자의 개인정보를 중요하게 생각하며,
+  「개인정보 보호법」 등 관련 법령을 준수합니다.
+  본 방침은 서비스가 수집·이용·보관·파기하는 개인정보 항목과
+  그 처리 방식을 안내합니다.
+</p>
+
+<h2>1. 수집하는 개인정보 항목 및 수집 방법</h2>
+<table>
+  <thead>
+    <tr><th>구분</th><th>항목</th><th>수집 방법</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>회원가입 · 로그인</td>
+      <td>이메일 주소, 사용자 식별자(UID), 비밀번호(암호화 저장)</td>
+      <td>이용자 직접 입력 (Supabase Auth)</td>
+    </tr>
+    <tr>
+      <td>라이브 송출</td>
+      <td>카메라 영상, 마이크 음성 (실시간 송출용, 서버 미저장)</td>
+      <td>이용자가 라이브 시작 시 디바이스 권한 허용</td>
+    </tr>
+    <tr>
+      <td>방송 · 시청 기록</td>
+      <td>방송 제목, 방송 시작/종료 시각, 시청자 ID</td>
+      <td>서비스 이용 시 자동 생성</td>
+    </tr>
+    <tr>
+      <td>푸시 알림</td>
+      <td>Expo Push Token, 디바이스 식별자</td>
+      <td>이용자가 알림 권한 허용 시 자동 수집</td>
+    </tr>
+    <tr>
+      <td>서비스 이용 기록</td>
+      <td>접속 IP, 접속 시각, 디바이스 정보(OS, 기종), 네트워크 상태</td>
+      <td>서비스 이용 시 자동 생성</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>2. 개인정보의 수집·이용 목적</h2>
+<ul>
+  <li>회원 식별 및 본인 인증, 부정 이용 방지</li>
+  <li>라이브 방송 송출 및 시청 기능 제공</li>
+  <li>실시간 방송에 필요한 카메라·마이크 입력 처리</li>
+  <li>푸시 알림(방송 시작 알림 등) 발송</li>
+  <li>서비스 운영, 문의 응대, 공지사항 전달</li>
+  <li>서비스 품질 개선 및 통계 분석</li>
+</ul>
+
+<h2>3. 권한 사용 안내 (Android)</h2>
+<table>
+  <thead>
+    <tr><th>권한</th><th>사용 목적</th><th>필수/선택</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>카메라 (CAMERA)</td><td>라이브 방송 송출</td><td>방송 시 필수</td></tr>
+    <tr><td>마이크 (RECORD_AUDIO)</td><td>라이브 방송 송출</td><td>방송 시 필수</td></tr>
+    <tr><td>오디오 설정 변경 (MODIFY_AUDIO_SETTINGS)</td><td>방송 음향 처리</td><td>방송 시 필수</td></tr>
+    <tr><td>네트워크 상태 (ACCESS_NETWORK_STATE)</td><td>연결 상태 확인 및 재연결</td><td>필수</td></tr>
+    <tr><td>인터넷 (INTERNET)</td><td>서버 통신 및 방송 송출</td><td>필수</td></tr>
+    <tr><td>푸시 알림</td><td>방송 시작/종료 등 안내</td><td>선택</td></tr>
+  </tbody>
+</table>
+<p>이용자는 디바이스 설정에서 언제든 권한을 철회할 수 있으며,
+이 경우 해당 기능 일부가 제한될 수 있습니다.</p>
+
+<h2>4. 개인정보의 보유 및 이용 기간</h2>
+<ul>
+  <li>회원 정보: 회원 탈퇴 시 즉시 파기</li>
+  <li>방송 메타데이터(제목, 시각 등): 1년</li>
+  <li>접속 기록: 「통신비밀보호법」에 따라 3개월</li>
+  <li>법령에 별도 보관 의무가 있는 경우 해당 기간 동안 보관</li>
+</ul>
+
+<h2>5. 개인정보의 제3자 제공</h2>
+<p>서비스는 이용자의 동의 없이 개인정보를 외부에 제공하지 않습니다.
+다만, 다음 경우 예외로 합니다.</p>
+<ul>
+  <li>이용자가 사전에 동의한 경우</li>
+  <li>법령의 규정에 의거하거나, 수사 목적으로 법령이 정한 절차에 따라 수사기관의 요구가 있는 경우</li>
+</ul>
+
+<h2>6. 개인정보 처리 위탁</h2>
+<p>서비스는 원활한 서비스 제공을 위해 다음과 같이 개인정보 처리 업무를 위탁하고 있습니다.</p>
+<table>
+  <thead>
+    <tr><th>수탁 업체</th><th>위탁 업무</th><th>처리 항목</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Supabase Inc.</td>
+      <td>회원 인증, 데이터베이스 저장, 파일 저장</td>
+      <td>이메일, 사용자 식별자, 방송/시청 기록</td>
+    </tr>
+    <tr>
+      <td>Agora.io (Agora Lab, Inc.)</td>
+      <td>실시간 영상·음성 전송 (RTC)</td>
+      <td>송출 영상·음성 스트림 (서버 저장 없음)</td>
+    </tr>
+    <tr>
+      <td>Expo (650 Industries, Inc.)</td>
+      <td>푸시 알림 전송, OTA 업데이트</td>
+      <td>Push Token, 디바이스 식별자</td>
+    </tr>
+    <tr>
+      <td>Google LLC</td>
+      <td>Android 앱 배포 (Play Store)</td>
+      <td>설치/업데이트 식별자</td>
+    </tr>
+    <tr>
+      <td>Apple Inc.</td>
+      <td>iOS 앱 배포 (App Store)</td>
+      <td>설치/업데이트 식별자</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>7. 이용자의 권리와 행사 방법</h2>
+<p>이용자는 언제든지 다음 권리를 행사할 수 있습니다.</p>
+<ul>
+  <li>개인정보 열람 요청</li>
+  <li>오류가 있을 경우 정정 요청</li>
+  <li>삭제 요청 (회원 탈퇴 포함)</li>
+  <li>처리 정지 요청</li>
+  <li>동의 철회</li>
+</ul>
+<p>위 권리는 앱 내 설정 또는 아래 연락처로 요청 시 지체 없이 조치됩니다.</p>
+
+<h2>8. 개인정보의 파기 절차 및 방법</h2>
+<ul>
+  <li>전자적 파일: 복구 불가능한 방법으로 영구 삭제</li>
+  <li>출력물: 분쇄 또는 소각</li>
+</ul>
+
+<h2>9. 개인정보의 안전성 확보 조치</h2>
+<ul>
+  <li>비밀번호 암호화 저장 (해시)</li>
+  <li>전송 구간 암호화 (HTTPS/TLS)</li>
+  <li>접근 권한 최소화 및 접근 통제</li>
+  <li>주요 인증 토큰의 안전한 저장 (expo-secure-store 사용)</li>
+</ul>
+
+<h2>10. 아동의 개인정보 보호</h2>
+<p>본 서비스는 만 14세 미만 아동을 대상으로 하지 않으며,
+만 14세 미만 아동의 회원가입을 원칙적으로 받지 않습니다.</p>
+
+<h2>11. 개인정보 보호 책임자 및 문의처</h2>
+<table>
+  <tr><th>구분</th><th>내용</th></tr>
+  <tr><td>운영자</td><td>샌드라이브 (SendLive)</td></tr>
+  <tr><td>이메일</td><td>umbaa@naver.com</td></tr>
+</table>
+<p class="sub">※ 위 정보는 운영자 변경 시 업데이트됩니다.</p>
+
+<h2>12. 개인정보처리방침의 변경</h2>
+<p>본 방침이 변경될 경우, 변경 사항은 본 페이지를 통해 시행 7일 전 공지합니다.
+중대한 변경은 30일 전 공지합니다.</p>
+
+<div class="effective">
+  본 개인정보처리방침은 <strong>2026년 4월 28일</strong>부터 시행됩니다.
+</div>
+
+<hr class="section-divider">
+
+<!-- =========================== ENGLISH =========================== -->
+<header id="en">
+  <h1>SendLive Privacy Policy</h1>
+  <p class="sub">Last updated: April 28, 2026 · Effective date: April 28, 2026</p>
+</header>
+
+<p>
+  SendLive (the "Service") respects your privacy and complies with applicable
+  data protection laws. This Privacy Policy describes what information we
+  collect, how we use it, and the choices you have.
+</p>
+
+<h2>1. Information We Collect</h2>
+<table>
+  <thead>
+    <tr><th>Category</th><th>Details</th><th>Method</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Account</td>
+      <td>Email, user ID (UID), hashed password</td>
+      <td>Provided by user (Supabase Auth)</td>
+    </tr>
+    <tr>
+      <td>Live Broadcast</td>
+      <td>Camera video and microphone audio (real-time stream, not stored on server)</td>
+      <td>Granted via device permission when user starts a stream</td>
+    </tr>
+    <tr>
+      <td>Broadcast / Viewing Records</td>
+      <td>Title, start/end timestamps, viewer IDs</td>
+      <td>Auto-generated during use</td>
+    </tr>
+    <tr>
+      <td>Push Notifications</td>
+      <td>Expo Push Token, device identifier</td>
+      <td>Auto-collected if user grants notification permission</td>
+    </tr>
+    <tr>
+      <td>Service Logs</td>
+      <td>IP address, access time, OS/device info, network state</td>
+      <td>Auto-generated during use</td>
+    </tr>
+  </tbody>
+</table>
+
+<h2>2. Purposes</h2>
+<ul>
+  <li>Account creation, authentication, and abuse prevention</li>
+  <li>Real-time live streaming (camera/microphone capture and transmission)</li>
+  <li>Push notifications (e.g., broadcast start alerts)</li>
+  <li>Service operation, customer support, and notices</li>
+  <li>Quality improvement and aggregate analytics</li>
+</ul>
+
+<h2>3. Android Permissions</h2>
+<table>
+  <thead><tr><th>Permission</th><th>Purpose</th><th>Required</th></tr></thead>
+  <tbody>
+    <tr><td>CAMERA</td><td>Live video broadcasting</td><td>Required when broadcasting</td></tr>
+    <tr><td>RECORD_AUDIO</td><td>Live audio broadcasting</td><td>Required when broadcasting</td></tr>
+    <tr><td>MODIFY_AUDIO_SETTINGS</td><td>Audio routing for streaming</td><td>Required when broadcasting</td></tr>
+    <tr><td>ACCESS_NETWORK_STATE</td><td>Connection monitoring and reconnection</td><td>Required</td></tr>
+    <tr><td>INTERNET</td><td>Server communication and streaming</td><td>Required</td></tr>
+    <tr><td>Push Notifications</td><td>Broadcast and service alerts</td><td>Optional</td></tr>
+  </tbody>
+</table>
+
+<h2>4. Retention</h2>
+<ul>
+  <li>Account data: deleted upon account closure</li>
+  <li>Broadcast metadata (title, timestamps): 1 year</li>
+  <li>Access logs: 3 months (per applicable communications law)</li>
+  <li>Other data: as required by applicable law</li>
+</ul>
+
+<h2>5. Third-Party Processors</h2>
+<table>
+  <thead><tr><th>Provider</th><th>Purpose</th><th>Data</th></tr></thead>
+  <tbody>
+    <tr><td>Supabase Inc.</td><td>Auth, database, storage</td><td>Email, user ID, broadcast records</td></tr>
+    <tr><td>Agora Lab, Inc.</td><td>Real-time video/audio (RTC)</td><td>Streamed media (not server-stored)</td></tr>
+    <tr><td>650 Industries, Inc. (Expo)</td><td>Push notifications, OTA updates</td><td>Push tokens, device identifier</td></tr>
+    <tr><td>Google LLC</td><td>Android distribution (Play Store)</td><td>Install/update identifiers</td></tr>
+    <tr><td>Apple Inc.</td><td>iOS distribution (App Store)</td><td>Install/update identifiers</td></tr>
+  </tbody>
+</table>
+
+<h2>6. Your Rights</h2>
+<ul>
+  <li>Access, correction, deletion, restriction of processing</li>
+  <li>Withdrawal of consent</li>
+  <li>Right to lodge a complaint with a supervisory authority</li>
+</ul>
+<p>Requests may be submitted via the contact email below.</p>
+
+<h2>7. Security</h2>
+<ul>
+  <li>Passwords stored as one-way hashes</li>
+  <li>HTTPS/TLS encryption in transit</li>
+  <li>Least-privilege access controls</li>
+  <li>Sensitive tokens stored via <code>expo-secure-store</code></li>
+</ul>
+
+<h2>8. Children</h2>
+<p>The Service is not directed to children under 14, and we do not knowingly
+collect personal information from children under 14.</p>
+
+<h2>9. Contact</h2>
+<table>
+  <tr><th>Operator</th><td>SendLive</td></tr>
+  <tr><th>Email</th><td>umbaa@naver.com</td></tr>
+</table>
+
+<h2>10. Changes</h2>
+<p>If we change this policy, we will post the updated version on this page at
+least 7 days before it takes effect (30 days for material changes).</p>
+
+<div class="effective">
+  This Privacy Policy is effective as of <strong>April 28, 2026</strong>.
+</div>
+
+<footer>
+  &copy; 2026 SendLive. All rights reserved.
+</footer>
+
+</div>
+</body>
+</html>
